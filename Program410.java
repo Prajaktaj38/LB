@@ -1,0 +1,26 @@
+import java.util.*;
+
+class Program410
+{
+     public static void main(String[] A)
+     {
+        ArrayList <String> aobj = new ArrayList<String>(10);
+
+        aobj.add("PPA");
+        aobj.add("LB");
+        aobj.add("Pyrhon");
+        aobj.add("Anguler");
+        aobj.add("LSP");
+
+        System.out.println(aobj);
+        System.out.println(aobj.size());     //5
+        System.out.println(aobj.contains("LSP"));
+        System.out.println(aobj.get(2));
+
+        aobj.remove(2);
+
+        System.out.println(aobj);
+        
+
+     }
+}
